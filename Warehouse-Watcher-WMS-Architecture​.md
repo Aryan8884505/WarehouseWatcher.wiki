@@ -1,0 +1,1 @@
+![](https://github.com/UndefinedChargers/WarehouseWatcher/blob/main/wiki/ww_architecture.jpg)
