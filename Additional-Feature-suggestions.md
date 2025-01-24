@@ -1,0 +1,1 @@
+* UI for a sensor would be useful where the user of the sensor can add instance and also simulate danger situation through the UI using buttons
