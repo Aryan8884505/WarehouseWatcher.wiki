@@ -5,6 +5,9 @@
 Description
 The (Python) application publishes sensor data to the HiveMQ broker
 
+Sensors
+Thermostat Sensor
+
 Pseudo (major function)
 * Topic
 > * Waterloo/Warehouse/Thermostat1/temperature
