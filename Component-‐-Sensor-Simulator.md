@@ -3,10 +3,8 @@
 [Library](https://github.com/eclipse-paho/paho.mqtt.python)
 
 Description
-The (Python) application publishes sensor data to the HiveMQ broker
+The (Python) application publishes sensor data to the HiveMQ broker.
 
-Sensors
-Thermostat Sensor
 
 Pseudo (major function)
 * Topic
