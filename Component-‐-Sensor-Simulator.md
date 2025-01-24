@@ -13,4 +13,7 @@ Pseudo (major function)
 * 3 temperature sensors (Room temp, Refrigerator , Freezer)
 * Thermostat temp data within normal range (i.e. no outage of freezer or refrigerator) is published to the topic every 3 seconds.
 
+### Thermostat Sensor
+
+
 
