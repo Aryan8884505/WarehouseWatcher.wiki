@@ -16,5 +16,8 @@ Pseudo (major function)
 
 ### Thermostat Sensor
 
-
+* Topic and Payload Best Practice
+[MQTT design best practices](https://docs.aws.amazon.com/whitepapers/latest/designing-mqtt-topics-aws-iot-core/mqtt-design-best-practices.html)
+[MQTT Topic and Payload Design](http://www.steves-internet-guide.com/mqtt-topic-payload-design-notes/)
+[Sensor Value from MQTT message](https://stackoverflow.com/questions/72032484/get-sensor-value-from-complicated-mqtt-message-nested-object-queries)
 
