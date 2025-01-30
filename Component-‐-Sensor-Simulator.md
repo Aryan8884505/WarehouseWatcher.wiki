@@ -15,7 +15,7 @@ Pseudo (major function)
 * Thermostat temp data within normal range (i.e. no outage of freezer or refrigerator) is published to the topic every 3 seconds.
 
 
-###State in a sensor.
+### State in a sensor.
 There are 4 states in a sensor
 0 = OK
 1 = Warning
