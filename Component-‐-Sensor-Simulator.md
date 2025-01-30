@@ -21,7 +21,7 @@ Pseudo (major function)
 > * 1 = Warning
 > * 2 = Critical
 > * 3 = Unknown.
-> * Reference link-https://docs.librenms.org/Developing/Sensor-State-Support/#key-concepts
+> * https://docs.librenms.org/Developing/Sensor-State-Support/#key-concepts
 
 ### Thermostat Sensor
 
