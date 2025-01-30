@@ -17,11 +17,11 @@ Pseudo (major function)
 
 ### State in a sensor
 * There are 4 states in a sensor
-* 0 = OK
-* 1 = Warning
-* 2 = Critical
-* 3 = Unknown.
-* Reference link-https://docs.librenms.org/Developing/Sensor-State-Support/#key-concepts
+> * 0 = OK
+> * 1 = Warning
+> * 2 = Critical
+> * 3 = Unknown.
+> * Reference link-https://docs.librenms.org/Developing/Sensor-State-Support/#key-concepts
 
 ### Thermostat Sensor
 
