@@ -14,6 +14,15 @@ Pseudo (major function)
 * 3 temperature sensors (Room temp, Refrigerator , Freezer)
 * Thermostat temp data within normal range (i.e. no outage of freezer or refrigerator) is published to the topic every 3 seconds.
 
+
+State in a sensor
+There are 4 states in a sensor
+0 = OK
+1 = Warning
+2 = Critical
+3 = Unknown
+Reference link-https://docs.librenms.org/Developing/Sensor-State-Support/#key-concepts
+
 ### Thermostat Sensor
 
 * Topic and Payload Best Practice
