@@ -14,7 +14,7 @@ Pseudo (major function)
 * 3 temperature sensors (Room temp, Refrigerator , Freezer)
 * Thermostat temp data within normal range (i.e. no outage of freezer or refrigerator) is published to the topic every 3 seconds.
 
-
+The json format for all the sensor are taken from the -https://support.monnit.com/article/211-rest-api-data-examples
 ### States in a sensor
 * There are 4 states in a sensor
 > * 0 = OK
